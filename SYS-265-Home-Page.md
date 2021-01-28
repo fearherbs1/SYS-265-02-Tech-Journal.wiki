@@ -4,4 +4,4 @@ During this class we will dive deeper into system administration using Windows S
 
 
 # Current Network Map as of 1-28-2021:
-![](https://i.imgur.com/TT23Veb.png)
+![](https://i.imgur.com/I36JY4w.png)
