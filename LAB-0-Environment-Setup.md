@@ -2,5 +2,27 @@
 In this lab we will be doing a basic setup of our boxes inside a windows active directory environment.
 
 # Box 1 Windows AD Server (ad01-thomas)
-This first box will run windows server core 2019, unlike last year where we used normal windows server.  
+* This first box will run windows server core 2019, unlike last year where we used normal windows server.
+* It has A IP of 10.0.5.2/24
+* The services It will be running are:
+   1. DNS
+   2. DHCP
+   3. Active directory domain controller
+
+# Box 2 PfSense
+* Our second box is our router, running PFsense a router OS based on FreeBSD
+* WAN IP: 10.0.17.116/24
+* LAN IP: 10.0.5.2/24
+* The services It will be running are:
+   1. Routing
+   2. NAT
+
+# Box 3 Management Windows Server
+* Our Third box is running windows server 2019 standard
+* This will have a GUI and we will use it to manage our Windows Server Core.
+* IP: 10.0.5.10
+* The services It will be running are:
+   1. Windows Server AD Remote Management Tools.
+
+
 
