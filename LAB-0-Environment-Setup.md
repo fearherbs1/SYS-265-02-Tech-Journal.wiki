@@ -32,3 +32,29 @@ In this lab we will be doing a basic setup of our boxes inside a windows active 
 * IP: 10.0.5.100 
 * It will not be running any services.
 
+
+
+# 3 Terms / Topics
+
+## 1.) Structure of the Get-DnsServerResoucre Record
+This was something I had to research in order to list all of my PTR records for one of the lab questions. 
+After consulting [Microsoft's Documentation](https://docs.microsoft.com/en-us/powershell/module/dnsserver/get-dnsserverresourcerecord?view=win10-ps)
+I was able to find the commands structure to craft the right command for PowerShell.
+```
+Get-DnsServerResourceRecord
+   [[-Name] <String>]
+   [-ComputerName <String>]
+   [-ZoneName] <String>
+   [-Node]
+   [-ZoneScope <String>]
+   [-VirtualizationInstance <String>]
+   [-RRType <String>]
+   [-CimSession <CimSession[]>]
+   [-ThrottleLimit <Int32>]
+   [-AsJob]
+   [<CommonParameters>]
+
+```
+
+
+
