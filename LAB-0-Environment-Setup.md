@@ -10,7 +10,7 @@ In this lab we will be doing a basic setup of our boxes inside a windows active 
    3. Active directory domain controller
 
 # Box 2 PfSense
-* Our second box is our router, running PFsense a router OS based on FreeBSD
+* Our second box is our router, running PfSense a router OS based on FreeBSD
 * WAN IP: 10.0.17.116/24
 * LAN IP: 10.0.5.2/24
 * The services It will be running are:
@@ -58,7 +58,7 @@ Get-DnsServerResourceRecord
 ## 2.) Traceroute (powershell method)
 I have always used the old way (tracert) so this seemed like it would be a good thing to know.  
 [This way is much more versatile. ](https://docs.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=win10-ps)
-as seen in the microsoft docs. We can use many diffrent parameters but here is an example:  
+as seen in the Microsoft docs. We can use many different parameters but here is an example:  
 `Test-NetConnection champlain.edu -TraceRoute -Hops 5 `
 
 ## 3.) Creating A AD domain via command line.
