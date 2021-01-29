@@ -66,8 +66,9 @@ This was surprisingly much more simple then I thought It would be.
 After the Service is installed with  
 ` Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 All we to do is create our forest with
-` Install-ADDSForest -DomainName (domainname)`
-
+` Install-ADDSForest -DomainName (domainname)`  
+and follow the prompts.
+[MicrosoftDocumentation](https://docs.microsoft.com/en-us/powershell/module/addsdeployment/install-addsforest?view=win10-ps)
 
 
 
