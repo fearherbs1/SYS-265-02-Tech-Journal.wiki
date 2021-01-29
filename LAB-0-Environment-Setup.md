@@ -61,4 +61,13 @@ I have always used the old way (tracert) so this seemed like it would be a good 
 as seen in the microsoft docs. We can use many diffrent parameters but here is an example:  
 `Test-NetConnection champlain.edu -TraceRoute -Hops 5 `
 
+## 3.) Creating A AD domain via command line.
+This was surprisingly much more simple then I thought It would be.
+After the Service is installed with  
+` Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+All we to do is create our forest with
+` Install-ADDSForest -DomainName (domainname)`
+
+
+
 
