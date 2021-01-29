@@ -36,7 +36,7 @@ In this lab we will be doing a basic setup of our boxes inside a windows active 
 
 # 3 Terms / Topics
 
-## 1.) Structure of the Get-DnsServerResoucre Record
+## 1.) Structure of the Get-DnsServerResoucreRecord Command
 This was something I had to research in order to list all of my PTR records for one of the lab questions. 
 After consulting [Microsoft's Documentation](https://docs.microsoft.com/en-us/powershell/module/dnsserver/get-dnsserverresourcerecord?view=win10-ps)
 I was able to find the commands structure to craft the right command for PowerShell.
@@ -55,6 +55,10 @@ Get-DnsServerResourceRecord
    [<CommonParameters>]
 
 ```
-
+## 2.) Traceroute (powershell method)
+I have always used the old way (tracert) so this seemed like it would be a good thing to know.  
+[This way is much more versatile. ](https://docs.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=win10-ps)
+as seen in the microsoft docs. We can use many diffrent parameters but here is an example:  
+`Test-NetConnection champlain.edu -TraceRoute -Hops 5 `
 
 
