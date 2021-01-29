@@ -20,9 +20,15 @@ In this lab we will be doing a basic setup of our boxes inside a windows active 
 # Box 3 Management Windows Server
 * Our Third box is running windows server 2019 standard
 * This will have a GUI and we will use it to manage our Windows Server Core.
+* It is joined to the domain created by our domain controller.
 * IP: 10.0.5.10
 * The services It will be running are:
    1. Windows Server AD Remote Management Tools.
 
-
+# Box 4 Windows 10 Client
+* Our Final Box (for now) is running windows 10 pro
+* It will be used to simulate a client computer in our infrastructure
+* It is joined to the domain created by our domain controller. 
+* IP: 10.0.5.100 
+* It will not be running any services.
 
