@@ -16,4 +16,4 @@ To Do this we:
 
 4.) Save at the Bottom and we are done! Now our Workstation can get An IP from DHCP
 
-
+![](https://i.imgur.com/gL1tVz8.png)
