@@ -23,3 +23,22 @@ we can now check for the snmp data using nmon01!
 
 ![](https://i.imgur.com/HYtSKlo.png)
 
+# Web01-SNMP
+
+Next up is our web server  
+first we install a snmp client with:  
+
+`sudo yum install net-snmp-utils net-snmp -y`
+
+And then edit our config as shown:  
+
+![](https://i.imgur.com/nYVkQVU.png)
+
+Allow the service through the firewall:
+`sudo firewall-cmd --permanent --add-port=161/udp`  
+`sudo firewall-cmd --reload`
+
+
+
+
+
