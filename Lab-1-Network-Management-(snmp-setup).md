@@ -12,3 +12,14 @@ To configure SNMP on our PfSense box we need to navigate to services -> SNMP and
 
 ![](https://i.imgur.com/LykJG4d.png)
 
+Before we can view our SNMP data we need something to view it with  
+
+we issue the following command on nmon-01  
+`sudo yum install net-snmp-utils -y`
+
+we can now check for the snmp data using nmon01!  
+
+`snmpwalk -Os -c SYS265 -v2c fw01-thomas`
+
+![](https://i.imgur.com/HYtSKlo.png)
+
