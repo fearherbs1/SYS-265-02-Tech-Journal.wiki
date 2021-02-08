@@ -44,7 +44,16 @@ Boom! now we can query web01 for snmp data:
 
 # AD-01 and mgmt01
 
+First we Install the SNMP service on our server using remote administration from mgmt01:  
 
+![](https://i.imgur.com/6OMQCqm.png)
+
+Then we need to enable a firewall rule on ad01 using a remote PowerShell session:  
+`Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True`  
+This allows us to manage the snmp service
+
+We can now go through remote computer management and setup our snmp service:  
+![](https://i.imgur.com/a53iCwY.png)
 
 
 
