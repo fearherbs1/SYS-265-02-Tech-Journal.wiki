@@ -34,9 +34,15 @@ And then edit our config as shown:
 
 ![](https://i.imgur.com/nYVkQVU.png)
 
-Allow the service through the firewall:
+Allow the service through the firewall:  
 `sudo firewall-cmd --permanent --add-port=161/udp`  
 `sudo firewall-cmd --reload`
+
+Boom! now we can query web01 for snmp data:  
+
+![](https://i.imgur.com/yDKpynj.png)
+
+# AD-01 and mgmt01
 
 
 
