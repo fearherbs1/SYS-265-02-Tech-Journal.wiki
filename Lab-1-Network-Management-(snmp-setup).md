@@ -48,12 +48,20 @@ First we Install the SNMP service on our server using remote administration from
 
 ![](https://i.imgur.com/6OMQCqm.png)
 
+After that Install the SNMP tools on MGMT01: 
+
+![](https://i.imgur.com/HkaTkLX.png)
+
 Then we need to enable a firewall rule on ad01 using a remote PowerShell session:  
 `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True`  
 This allows us to manage the snmp service
 
 We can now go through remote computer management and setup our snmp service:  
-![](https://i.imgur.com/a53iCwY.png)
+![](https://i.imgur.com/a53iCwY.png)  
+
+Once We Restart the SNMP Service on ad01 we are good to view the data!
+
+![](https://i.imgur.com/ZvgYkaU.png)  
 
 
 
