@@ -69,8 +69,4 @@ Once We Restart the SNMP Service on ad01 we are good to view the data!
 
 2.) It took me some clicking around but after a bit I was able to find where the SNMP tools feature was listed on the add roles and features wizard. It was under feature remote administration tools. 
 
-3.) After some searching we decided to use [Grafana Influx DB and Telegraf](https://techexpert.tips/grafana/grafana-monitoring-snmp-devices/) for our network monitoring project. This allows us to create cool graphs and alerts for our SNMP data. https://techexpert.tips/grafana/grafana-monitoring-snmp-devices/ 
-
-
-
-
+3.) After some searching we decided to use [Grafana Influx DB and Telegraf](https://techexpert.tips/grafana/grafana-monitoring-snmp-devices/) for our network monitoring project. This allows us to create cool graphs and alerts for our SNMP data. 
