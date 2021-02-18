@@ -19,4 +19,17 @@ we will select new keypair, name it and then download the ssh keys.
 **These are what's used to remote into your server do not lose them!!**  
 
 ![](https://i.imgur.com/sFrMVsc.png)  
-  
+
+
+Now we can launch our instance!   
+
+![](https://i.imgur.com/W2C50UT.png)
+
+To view our IP we click view instances and look at the instance we just created:  
+
+![](https://i.imgur.com/rvK3ksa.png)  
+
+Now using a ssh program that supports Key Based Auth, we can use enter the vm!  
+
+
+
