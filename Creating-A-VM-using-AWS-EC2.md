@@ -31,8 +31,8 @@ To view our IP we click view instances and look at the instance we just created:
 
 Now using a ssh program that supports Key Based Auth, we can use enter the vm!  
 
-![](https://i.imgur.com/16SqfJ3.png)
+![](https://i.imgur.com/NAcB4Bp.png)
 
 
-
+![](https://i.imgur.com/Abod7AY.png)
 
