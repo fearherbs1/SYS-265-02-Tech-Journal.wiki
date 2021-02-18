@@ -69,4 +69,6 @@ Now we can RDP into our windows Box!
 
 ![](https://i.imgur.com/SQ719LT.png)
 
+## Reflection:
 
+AWS is super cool. There is tons of options for instances you can spin up for almost everything. It is super eazy controllable and fast to set up. The pricing also seems competitive. 
