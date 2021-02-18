@@ -15,3 +15,8 @@ Then We can click review and launch at the bottom and then Launch
 
 It will then ask us to create a ssh keypair.  
 
+we will select new keypair, name it and then download the ssh keys.    
+**These are what's used to remote into your server do not lose them!!**  
+
+![](https://i.imgur.com/sFrMVsc.png)  
+  
