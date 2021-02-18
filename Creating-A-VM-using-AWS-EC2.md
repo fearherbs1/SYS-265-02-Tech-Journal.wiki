@@ -57,6 +57,13 @@ Go back to our Security Group and add port 3389 to our security group:
 
 ![](https://i.imgur.com/hOXAbWj.png)
 
+Now to get our windows password we select our vm and click the get windows password via the dropdown:
+
+![](https://i.imgur.com/AExJw4Y.png)
+
+Enter our private key and we now have our windows password!
+
+
 Now we can RDP into our windows Box!
 
 
