@@ -1,5 +1,5 @@
 # Today we will leverage the cloud by using AWS
-## Creating our VM
+## Creating our Linux VM
 First we log into our web portal and launch a virtual machine:  
 ![](https://i.imgur.com/fqBkc8i.png)
 
@@ -35,4 +35,31 @@ Now using a ssh program that supports Key Based Auth, we can use enter the vm!
 
 
 ![](https://i.imgur.com/Abod7AY.png)
+
+## Creating our Windows VM
+
+Now going back to the same menu we are going to select a windows vm instead this time:  
+
+![](https://i.imgur.com/1LaPiVb.png)  
+
+
+Now we use the default values until we reach step 6:  
+
+Here we select the security group we used before:
+
+![](https://i.imgur.com/5JubCHh.png)
+
+
+Use our existing keypair and launch the instance  
+
+
+Go back to our Security Group and add port 3389 to our security group:
+
+![](https://i.imgur.com/hOXAbWj.png)
+
+Now we can RDP into our windows Box!
+
+
+
+
 
