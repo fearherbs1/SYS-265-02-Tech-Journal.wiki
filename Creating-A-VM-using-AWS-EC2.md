@@ -67,6 +67,6 @@ Enter our private key and we now have our windows password!
 Now we can RDP into our windows Box!
 
 
-
+![](https://i.imgur.com/SQ719LT.png)
 
 
