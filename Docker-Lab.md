@@ -29,10 +29,29 @@ To edit our hostname we do:
 change the value, then reboot.
 
 ### Sudo User:
-`adduser thomas`
-`usermod -aG sudo thomas`
+`adduser thomas`  
+`usermod -aG sudo thomas`  
 
 Now we have our sudo user!
 
+## Now it's time for docker!
+
+Install some dependencies:   
+`sudo apt install apt-transport-https ca-certificates curl software-properties-common`  
+
+Add the GPG key for the docker repo:  
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`  
+
+Add the docker Repo to APT:  
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`  
+
+Update our sources:  
+`sudo apt update`  
+
+Install Docker:  
+`sudo apt install docker-ce`  
+
+Docker should now be running!    
+`sudo systemctl status docker-ce`  
 
 
