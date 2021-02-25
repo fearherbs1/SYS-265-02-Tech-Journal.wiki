@@ -28,3 +28,11 @@ To edit our hostname we do:
 `sudo vim /etc/hostname`  
 change the value, then reboot.
 
+### Sudo User:
+`adduser thomas`
+`usermod -aG sudo thomas`
+
+Now we have our sudo user!
+
+
+
