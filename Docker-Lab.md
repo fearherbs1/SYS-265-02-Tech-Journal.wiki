@@ -54,4 +54,18 @@ Install Docker:
 Docker should now be running!    
 `sudo systemctl status docker-ce`  
 
+## Now we need also will install docker-compose:  
+First check for the latest version at the repo here:  
+https://github.com/docker/compose/releases  
 
+And add the version number to this command in this case we are using 1.28.4:  
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`  
+
+Allow it to execute:  
+`sudo chmod +x /usr/local/bin/docker-compose`  
+
+Now we can check our work by running:  
+`docker-compose --version`  
+
+ 
