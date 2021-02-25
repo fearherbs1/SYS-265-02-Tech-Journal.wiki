@@ -23,3 +23,8 @@ network:
 
 And then apply our settings with:  
 `sudo netplan apply`  
+
+To edit our hostname we do:    
+`sudo vim /etc/hostname`  
+change the value, then reboot.
+
