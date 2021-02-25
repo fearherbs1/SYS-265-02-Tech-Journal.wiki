@@ -69,3 +69,53 @@ Now we can check our work by running:
 `docker-compose --version`  
 
  
+## Test Container  
+
+Now we will spin up a wordpress container to test our work:  
+
+First make a folder for our project:  
+`mkdir my_wordpress/`  
+
+Then make a docker compose file inside that folder:  
+`sudo vim docker-compose.yml`
+
+Enter this into that file:  
+```
+version: '3.3'
+
+services:
+   db:
+     image: mysql:5.7
+     volumes:
+       - db_data:/var/lib/mysql
+     restart: always
+     environment:
+       MYSQL_ROOT_PASSWORD: somewordpress
+       MYSQL_DATABASE: wordpress
+       MYSQL_USER: wordpress
+       MYSQL_PASSWORD: wordpress
+
+   wordpress:
+     depends_on:
+       - db
+     image: wordpress:latest
+     ports:
+       - "8000:80"
+     restart: always
+     environment:
+       WORDPRESS_DB_HOST: db:3306
+       WORDPRESS_DB_USER: wordpress
+       WORDPRESS_DB_PASSWORD: wordpress
+       WORDPRESS_DB_NAME: wordpress
+volumes:
+    db_data: {}
+```
+
+Then we can build and run our prodject:  
+`docker-compose up -d`  
+
+We can now access wordpress via the port listed in: `sudo docker ps`  
+
+![](https://i.imgur.com/8NRsopL.png)
+
+
