@@ -3,10 +3,10 @@ Git is quite the amazing tool its like google drive but 10x cooler.
 
 some of the more useful commands I learned are:
 
-`git clone` clones git repo  
-`git commit -a` commits all changed files in a repo  
-`git config --global user.name "username"` adds you username to github config  
-`git config --global user.email "email"` adds you email to github config
+`git clone` clones git repo    
+`git commit -a` commits all changed files in a repo    
+`git config --global user.name "username"` adds you username to github config    
+`git config --global user.email "email"` adds you email to github config  
 `git push` pushes changes    
 `git remote add origin (githublink)` add origin for an existing remote repo (github in this case)  
 
