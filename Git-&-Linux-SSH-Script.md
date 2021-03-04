@@ -27,3 +27,8 @@ sudo chown -R ${USER}:${USER} /home/${USER}/.ssh
 ```
 
 It has two arguments, the first is the name of the user you want to create and the second is you username (so the script can find the public key file)  
+
+For the key authentication to work we had to create rsa keys.  
+This was done with:
+`ssh-keygen -t rsa -C "sys-265"`    
+
