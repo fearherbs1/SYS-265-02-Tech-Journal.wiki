@@ -8,8 +8,8 @@ some of the more useful commands I learned are:
 `git config --global user.name "username"` adds you username to github config    
 `git config --global user.email "email"` adds you email to github config  
 `git push` pushes changes    
-`git remote add origin (githublink)` add origin for an existing remote repo (github in this case)
-`git status` check status of repo  
+`git remote add origin (githublink)` add origin for an existing remote repo (github in this case)  
+`git status` check status of repo     
 
 
 # SSH Script
