@@ -62,7 +62,7 @@ Now we should be able to ssh into our windows host from our controller!
 
 # Start Using Ansible
 
-# Create our inventory file
+## Create our inventory file
 
 First we need an inventory file. This file holds all of our hosts.  
 We can also set groups of hosts to run runbooks with.    
@@ -86,6 +86,7 @@ wks01-thomas
 [windows:vars]
 ansible_shell_type=powershell
 ```
+## Testing connection to our nodes:
 
 Now we can test connectivity to our hosts using some of the built in ping modules:
 
@@ -104,4 +105,23 @@ Note: If you get an error about using a ssh password you can either accept the k
 [defaults]
 host_key_checking = false
 ```
+
+## installing ansible images  
+
+Using ansible galaxy we can grab images to use with our playbooks.  
+Here is an example of us downloading the node_exporter image to the roles folder:  
+
+`ansible-galaxy install geerlingguy.apache -p roles/`  
+
+## Using Playbooks:
+
+Now that we are all set up we can use runbooks to install some software.  
+Some examples [are listed on my repo here](https://github.com/fearherbs1/ansible-playbooks).  
+
+For Linux:  
+
+
+For Windows:  
+`
+
 
