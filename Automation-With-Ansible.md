@@ -1,23 +1,7 @@
 # Prepare our Hosts and Controller:
 
-## Controller:
-Note: Our controller is running Ubuntu Server 20.04 LTS  
 
-Create a deployer user and give it root access:  
-`sudo adduser deployer`  
-`sudo usermod -aG sudo deployer`
-
-Install ansible with:  
-`sudo apt install ansible sshpass python3-paramiko`  
-
-Generate an ssh key to use when we log into systems:
-`ssh-keygen -t rsa -C "{key comment goes here}"`  
-
-Copy that key to all of your linux systems:  
-`sudo ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@{IP OR HOSTNAME HERE}` 
-
-
-## Linux:
+## Linux Nodes:
 Note: Our nodes will be running Centos, but it should not matter the distro besides the commands for creating a user.  
 
 Add a deployer user that ansible can use and give it root access:
@@ -33,7 +17,32 @@ Now we will create a file that will allow our deployer user to elevate to root w
 
 Add the following line:  
 
-`deployer          ALL=(ALL)          NOPASSWD: ALL`
+`deployer          ALL=(ALL)          NOPASSWD: ALL`  
 
-## Windows:
+## Controller:
+Note: Our controller is running Ubuntu Server 20.04 LTS  
+
+Create a deployer user and give it root access:  
+`sudo adduser deployer`  
+`sudo usermod -aG sudo deployer`  
+
+Install ansible with:  
+`sudo apt install ansible sshpass python3-paramiko`  
+
+Generate an ssh key to use when we log into systems:  
+`ssh-keygen -t rsa -C "{key comment goes here}"`  
+
+Copy that key to all of your linux systems:    
+`sudo ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@{IP OR HOSTNAME HERE}` 
+
+To give us some time, execute these commands to allow login with the key without prompting for the password for 4 hours:  
+`eval$(ssh-agent)`  
+`ssh-add -t 14400`  
+
+Be sure to test that you can ssh into each linux host using the key and elevate to root without a password prompt!  
+
+
+
+
+## Windows Nodes:
 
