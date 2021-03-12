@@ -118,10 +118,12 @@ Here is an example of us downloading the node_exporter image to the roles folder
 Now that we are all set up we can use runbooks to install some software.  
 Some examples [are listed on my repo here](https://github.com/fearherbs1/ansible-playbooks).  
 
-For Linux:  
+Be sure to check that your host group names are the same as the ones in the playbook!   
+
+For the sample node_exporter linux playbook:  
 
 
-For Windows:  
-`
+For the sample windows_software windows playbook:  
+`ansible-playbook -i inventory.txt roles/windows_sofware.yml -u thomas.autiello-adm@thomas.local --ask-pass`  
 
 
