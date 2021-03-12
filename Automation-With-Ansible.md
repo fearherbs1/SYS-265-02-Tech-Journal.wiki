@@ -4,7 +4,7 @@
 ## Linux Nodes:
 Note: Our nodes will be running Centos, but it should not matter the distro besides the commands for creating a user.  
 
-Add a deployer user that ansible can use and give it root access:
+Add a deployer user that ansible can use and give it root access:  
 **MAKE SURE TO MAKE THE PASSWORDS THE SAME ON EVERY NODE**  
 
 `sudo adduser deployer`  
