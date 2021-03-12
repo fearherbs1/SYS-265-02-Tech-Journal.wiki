@@ -96,6 +96,12 @@ Here we test our windows_nodes:
 Note: We are using a domain account that can log into all of our nodes.  
 `ansible windows -i inventory.txt -m win_ping -u thomas.autiello-adm@thomas.local --ask-pass`  
 
-Note: If you get an error about using a ssh password you can either accept the keys on the hosts or make a file where you are runnign ansible with the following in it:  
+Note: If you get an error about using a ssh password you can either accept the keys on the hosts or make a file where you are running ansible with the following in it:  
 
+`sudo vim ansible.cfg`  
+
+```
+[defaults]
+host_key_checking = false
+```
 
