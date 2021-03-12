@@ -64,7 +64,9 @@ Now we should be able to ssh into our windows host from our controller!
 
 # Create our inventory file
 
-First we need an inventory file. Here is where we can set groups of hosts to run runbooks with.  
+First we need an inventory file. This file holds all of our hosts.  
+We can also set groups of hosts to run runbooks with.    
+Dont forget the `[windows:vars]` and `ansible_shell_type=powershell` lines if using windows hosts!  
 Here is an example inventory.txt:  
 
 On our controller:  
@@ -72,7 +74,6 @@ On our controller:
 `sudo vim inventory.txt`  
 
 ```
-
 [nodeexporter_nodes]
 ansible1-thomas
 [webmin_nodes]
@@ -82,7 +83,5 @@ mgmt01-thomas
 wks01-thomas
 [windows:vars]
 ansible_shell_type=powershell
-
-
 ```
 
