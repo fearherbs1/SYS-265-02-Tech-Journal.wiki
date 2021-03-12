@@ -76,8 +76,10 @@ On our controller:
 ```
 [nodeexporter_nodes]
 ansible1-thomas
+ansible4-thomas
 [webmin_nodes]
 ansible2-thomas
+ansible3-thomas
 [windows_nodes]
 mgmt01-thomas
 wks01-thomas
@@ -86,4 +88,14 @@ ansible_shell_type=powershell
 ```
 
 Now we can test connectivity to our hosts using some of the built in ping modules:
+
+Here we test our nodeexporter_nodes:  
+`ansible nodeexporter_nodes -m ping -i inventory.txt` 
+
+Here we test our windows_nodes:
+Note: We are using a domain account that can log into all of our nodes.  
+`ansible windows -i inventory.txt -m win_ping -u thomas.autiello-adm@thomas.local --ask-pass`  
+
+Note: If you get an error about using a ssh password you can either accept the keys on the hosts or make a file where you are runnign ansible with the following in it:  
+
 
