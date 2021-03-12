@@ -8,7 +8,7 @@ Add a deployer user that ansible can use and give it root access:
 **MAKE SURE TO MAKE THE PASSWORDS THE SAME ON EVERY NODE**  
 
 `sudo adduser deployer`  
-`sudo passwd deployer`
+`sudo passwd deployer`  
 `sudo usermod -aG wheel deployer`  
  
 Now we will create a file that will allow our deployer user to elevate to root without a password:  
