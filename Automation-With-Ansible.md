@@ -16,9 +16,9 @@ Now we will create a file that will allow our deployer user to elevate to root w
 `sudo vim /etc/sudoers.d/ansible`  
 
 Add the following line:  
-
-`deployer          ALL=(ALL)          NOPASSWD: ALL`  
-
+```
+deployer          ALL=(ALL)          NOPASSWD: ALL
+```
 ## Controller:
 Note: Our controller is running Ubuntu Server 20.04 LTS  
 
