@@ -121,9 +121,13 @@ Some examples [are listed on my repo here](https://github.com/fearherbs1/ansible
 Be sure to check that your host group names are the same as the ones in the playbook!   
 
 For the sample node_exporter linux playbook:  
-
+`ansible-playbook -i inventory.txt roles/nodexporter.yml`  
 
 For the sample windows_software windows playbook:  
 `ansible-playbook -i inventory.txt roles/windows_sofware.yml -u thomas.autiello-adm@thomas.local --ask-pass`  
+
+
+The software has now been installed via our playbooks!
+
 
 
