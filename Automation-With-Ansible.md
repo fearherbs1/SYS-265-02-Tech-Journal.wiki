@@ -85,3 +85,5 @@ wks01-thomas
 ansible_shell_type=powershell
 ```
 
+Now we can test connectivity to our hosts using some of the built in ping modules:
+
