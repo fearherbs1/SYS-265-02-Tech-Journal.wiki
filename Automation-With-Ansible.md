@@ -72,7 +72,16 @@ On our controller:
 `sudo vim inventory.txt`  
 
 ```
-[windows]
+
+[nodeexporter_nodes]
+ansible1-thomas
+[webmin_nodes]
+ansible2-thomas
+[windows_nodes]
+mgmt01-thomas
+wks01-thomas
+[windows:vars]
+ansible_shell_type=powershell
 
 
 ```
