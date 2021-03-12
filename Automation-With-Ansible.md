@@ -51,9 +51,10 @@ Install openssh via an admin powershell prompt:
 `Start-Service sshd`  
 `Set-Service -Name sshd -StartupType 'Automatic'`  
 
-Set it so powershell is our default prompt when we ssh in:  
+Set it so powershell is our default prompt when we ssh in with these **2** commands:  
 
 `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`  
+  
 `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`  
 
 Now we should be able to ssh into our windows host from our controller!  
