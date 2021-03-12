@@ -60,4 +60,20 @@ Set it so powershell is our default prompt when we ssh in with these **2** comma
 Now we should be able to ssh into our windows host from our controller!  
 
 
+# Start Using Ansible
+
+# Create our inventory file
+
+First we need an inventory file. Here is where we can set groups of hosts to run runbooks with.  
+Here is an example inventory.txt:  
+
+On our controller:  
+
+`sudo vim inventory.txt`  
+
+```
+[windows]
+
+
+```
 
