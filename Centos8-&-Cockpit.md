@@ -37,6 +37,8 @@ And then allow it though our firewall with:
 `sudo firewall-cmd --permanent --zone=public --add-service=cockpit`  
 `sudo firewall-cmd --reload`  
 
+We Can then access our web interface under https://(serveriphere):9090  
+
 From this interface we can do may things from monitoring server status to joining domains and controlling vms.  
 
 The full docs for cockpit are [HERE](https://cockpit-project.org/guide/latest/) 
