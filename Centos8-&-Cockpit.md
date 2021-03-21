@@ -54,7 +54,7 @@ Note on Joining AD Domins via the Join Domain Button:
 
 For some reason I could not login with my ad creds after joining the domain this way.  
 In order to fix this I added:
-`ad_gpo_access_control = permissive` to To `/etc/sssd/sssd.conf`
+`ad_gpo_access_control = permissive` to `/etc/sssd/sssd.conf`
 and restarted sssd  
 
 Also to make all domain admins Sudo users do this:  
