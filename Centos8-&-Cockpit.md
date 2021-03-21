@@ -46,6 +46,9 @@ From this interface we can do may things from monitoring server status to joinin
 The full docs for cockpit are [HERE](https://cockpit-project.org/guide/latest/)   
 and the Guide for RHEL/CentOS is [HERE](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/managing_systems_using_the_rhel_8_web_console/index) 
 
+What the WebUI Looks Like:  
+![](https://i.imgur.com/xlRmVmF.png)  
+
 
 Note on Joining AD Domins via the Join Domain Button:  
 
