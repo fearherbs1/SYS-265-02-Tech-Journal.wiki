@@ -50,6 +50,15 @@ What the WebUI Looks Like:
 ![](https://i.imgur.com/xlRmVmF.png)  
 
 
+Installing the Dashboard Module:
+`sudo dnf install cockpit-dashboard`  
+
+This module allows us to add other servers so we can see all of our servers on one screen.  
+
+Example:  
+![](https://i.imgur.com/TJC64eH.png)  
+
+
 Note on Joining AD Domins via the Join Domain Button:  
 
 For some reason I could not login with my ad creds after joining the domain this way.  
