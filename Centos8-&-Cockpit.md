@@ -52,8 +52,8 @@ In order to fix this I added:
 `ad_gpo_access_control = permissive` to To `/etc/sssd/sssd.conf`
 and restarted sssd  
 
-Also to make all domain admins Sudo users do this:
-`visudo`  
+Also to make all domain admins Sudo users do this:  
+`visudo`   
 and add this line:  
 `%Domain^Admins ALL=(ALL) ALL`  
 
