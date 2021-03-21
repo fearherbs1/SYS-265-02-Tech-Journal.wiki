@@ -42,6 +42,21 @@ We Can then access our web interface under https://(serveriphere):9090
 From this interface we can do may things from monitoring server status to joining domains and controlling vms.  
 
 The full docs for cockpit are [HERE](https://cockpit-project.org/guide/latest/)   
-and the Guide for RHEL/CentOS is [HERE](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/managing_systems_using_the_rhel_8_web_console/index)  
+and the Guide for RHEL/CentOS is [HERE](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/managing_systems_using_the_rhel_8_web_console/index) 
+
+
+Note on Joining AD Domins via the Join Domain Button:  
+
+For some reason I could not login with my ad creds after joining the domain this way.  
+In order to fix this I added:
+`ad_gpo_access_control = permissive` to To `/etc/sssd/sssd.conf`
+and restarted sssd  
+
+Also to make all domain admins Sudo users do this:
+`visudo`  
+and add this line:  
+`%Domain^Admins ALL=(ALL) ALL`  
+
+
 
 
