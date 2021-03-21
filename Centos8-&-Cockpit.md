@@ -1,3 +1,5 @@
+NOTE: Centos8 is soon to be depreciated!  
+
 # nmcli
 
 This is another command line tool we can use to configure our networking.  
