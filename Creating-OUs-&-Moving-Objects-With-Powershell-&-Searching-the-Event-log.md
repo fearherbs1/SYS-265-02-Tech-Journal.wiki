@@ -22,3 +22,8 @@ Get-ADOrganizationalUnit -Identity 'OU=Test OU,DC=thomas,DC=local' |
 Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru |
 Remove-ADOrganizationalUnit -Confirm:$false
 ```
+
+Search the event log for a string:  
+here we are searching the system logs for the string "PuTTY"  
+
+`Get-Event-Log -Logname System -Message *putty*`
